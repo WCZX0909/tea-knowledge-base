@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="10 道茶知识单选题：答完即时看解析，获得分数、评价和逐题回顾，还可以重新挑战。">
+  <meta name="theme-color" content="#173f35">
+  <title>茶知识自测 · 一盏茶</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-quiz">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="一盏茶 · 返回首页">
+        <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" focusable="false">
+              <path d="M4.6 12.8c3.3-.3 6.1-1.7 8.1-4.8.8-1.2 1.4-2.6 1.8-4.3 2.9 2.4 4.2 5.5 3.8 8.8-.5 3.7-3.5 6.4-7.6 6.4-3.8 0-6.5-2-8.3-6.1 1.3.1 2.1.1 2.2 0Z" fill="currentColor"/>
+              <path d="M3.7 20c3.4-.9 6.5-2.4 9.2-4.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+        <span><span class="brand-text">一盏茶</span><span class="brand-sub">中国茶文化知识库</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span aria-hidden="true"><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="tea-types.html">茶叶分类</a></li>
+          <li><a href="brewing.html">冲泡指南</a></li>
+          <li><a href="teaware.html">茶器礼仪</a></li>
+          <li><a href="history.html">茶史传播</a></li>
+          <li><a href="quiz.html" aria-current="page">知识自测</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="pageTitle">
+      <div class="page-hero-bg">
+        <img src="assets/images/tea-golden-cup.webp" alt="金边茶杯中盛着琥珀色茶汤，杯沿与茶汤映着暖金色的光" width="1400" height="2489" fetchpriority="high">
+      </div>
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">知识自测</span>
+        </nav>
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>知识自测 · 伍</p>
+        <h1 id="pageTitle">十道题，测测茶知识</h1>
+        <p>从茶类分类到冲泡水温，从茶桌礼仪到千年茶史。每题都有即时解析，答完还能看到自己的得分与逐题回顾。</p>
+      </div>
+      <span class="page-index" aria-hidden="true">05</span>
+    </section>
+
+    <section class="section" aria-labelledby="quizSectionTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>茶识小测 · 共 10 题</p>
+          <h2 id="quizSectionTitle">像喝茶一样，慢慢答题</h2>
+          <p>每题选择一个最合适的答案。答对一题得 1 分，答完即可查看成绩、解析和逐题回顾。</p>
+        </div>
+
+        <div class="quiz-layout">
+          <div class="quiz-shell">
+            <div id="quizPlay">
+              <div class="quiz-top">
+                <span id="quizCounter">第 1 / 10 题</span>
+                <span id="quizScoreBadge">已答对 0 题</span>
+              </div>
+              <div class="quiz-progress" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                <span id="quizProgressBar"></span>
+              </div>
+              <p class="quiz-kicker">单选题 · SINGLE CHOICE</p>
+              <h2 class="quiz-question" id="quizQuestion" tabindex="-1">正在准备题目…</h2>
+              <div class="quiz-options" id="quizOptions" role="group" aria-labelledby="quizQuestion"></div>
+              <div class="quiz-feedback" id="quizFeedback" hidden aria-live="polite">
+                <p class="feedback-result" id="feedbackResult"></p>
+                <p id="feedbackText"></p>
+              </div>
+              <div class="quiz-actions">
+                <button class="btn btn-dark" id="nextQuestion" type="button" hidden>下一题 →</button>
+              </div>
+            </div>
+
+            <div class="quiz-result" id="quizResult" hidden aria-live="polite">
+              <p class="result-kicker">答题完成 · 自测结果</p>
+              <div class="score-ring" id="scoreRing">
+                <div class="score-ring-inner"><div><strong id="scoreValue">0</strong>/ 10 题</div></div>
+              </div>
+              <h2 id="scoreTitle">答题完成</h2>
+              <p class="score-message" id="scoreMessage"></p>
+              <div class="result-actions">
+                <button class="btn btn-gold" id="retryQuiz" type="button">↻ 重新挑战</button>
+                <a class="btn btn-outline" href="tea-types.html">回到茶叶分类</a>
+              </div>
+              <div class="review-box">
+                <h3>逐题回顾</h3>
+                <div class="review-list" id="reviewList"></div>
+              </div>
+            </div>
+            <noscript>
+              <p class="field-hint">这个知识自测需要浏览器启用 JavaScript 才能答题，请开启后再试。</p>
+            </noscript>
+          </div>
+
+          <aside class="quiz-side" aria-label="答题提示">
+            <figure class="image-card">
+              <img src="assets/images/tea-oolong.webp" alt="青花瓷茶壶中泡着舒展的乌龙茶叶，壶盖与干茶安静地放在一旁" width="1400" height="2100" loading="lazy">
+              <figcaption>静下心来，答案就在茶香里</figcaption>
+            </figure>
+            <div class="quiz-tips">
+              <h3>答题小提示</h3>
+              <ul>
+                <li>点击你认为正确的选项，答案会立刻揭晓。</li>
+                <li>每题只有一个正确答案，答对一题得 1 分。</li>
+                <li>答错也没关系，后面会告诉你正确答案和原因。</li>
+                <li>所有题目都来自本站的五个知识栏目，可以随时回去复习。</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight-top" aria-label="继续探索">
+      <div class="container">
+        <div class="next-links">
+          <a class="next-link" href="history.html">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M19 12H5m5.5-5.5L5 12l5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><small>上一篇 · 千年茶事</small><strong>茶史与传播</strong></span>
+          </a>
+          <a class="next-link next-right" href="index.html">
+            <span><small>回到开始 · 一盏茶</small><strong>返回首页</strong></span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-5.5-5.5L19 12l-5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html" aria-label="一盏茶 · 返回首页">
+            <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" focusable="false">
+              <path d="M4.6 12.8c3.3-.3 6.1-1.7 8.1-4.8.8-1.2 1.4-2.6 1.8-4.3 2.9 2.4 4.2 5.5 3.8 8.8-.5 3.7-3.5 6.4-7.6 6.4-3.8 0-6.5-2-8.3-6.1 1.3.1 2.1.1 2.2 0Z" fill="currentColor"/>
+              <path d="M3.7 20c3.4-.9 6.5-2.4 9.2-4.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+            <span><span class="brand-text">一盏茶</span><span class="brand-sub">中国茶文化知识库</span></span>
+          </a>
+          <p>从一片茶叶出发，认识中国茶的科学、技艺与生活美学。边看、边泡、边学，让知识像茶香一样慢慢散开。</p>
+        </div>
+        <div>
+          <h2 class="footer-title">知识栏目</h2>
+          <ul class="footer-links">
+            <li><a href="tea-types.html">茶叶分类</a></li>
+            <li><a href="brewing.html">冲泡指南</a></li>
+            <li><a href="teaware.html">茶器礼仪</a></li>
+            <li><a href="history.html">茶史传播</a></li>
+            <li><a href="quiz.html">知识自测</a></li>
+            <li><a href="index.html#siteSearchForm">知识速查</a></li>
+          </ul>
+        </div>
+        <div class="footer-tip">
+          <h2 class="footer-title">今日茶语</h2>
+          <p><strong>茶者，南方之嘉木也。</strong>—— 陆羽《茶经》</p>
+          <p>内容参考《茶经》、GB/T 30766-2014《茶叶分类》等公开资料，仅供科普分享。冲泡时间与用量为日常参考，可按个人口味调整。</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 一盏茶 · 中国茶文化知识库</span>
+        <span>图片素材来自 Pexels · <a href="assets/images/CREDITS.md">图片来源说明</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="返回页面顶部">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+      <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <script src="js/main.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</body>
+</html>

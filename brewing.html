@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="六大茶类的水温、投茶量、出汤时间与冲泡步骤，并可使用智能冲泡助手按杯容量计算建议投茶量。">
+  <meta name="theme-color" content="#173f35">
+  <title>冲泡指南 · 一盏茶</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-brewing">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="一盏茶 · 返回首页">
+        <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" focusable="false">
+              <path d="M4.6 12.8c3.3-.3 6.1-1.7 8.1-4.8.8-1.2 1.4-2.6 1.8-4.3 2.9 2.4 4.2 5.5 3.8 8.8-.5 3.7-3.5 6.4-7.6 6.4-3.8 0-6.5-2-8.3-6.1 1.3.1 2.1.1 2.2 0Z" fill="currentColor"/>
+              <path d="M3.7 20c3.4-.9 6.5-2.4 9.2-4.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+        <span><span class="brand-text">一盏茶</span><span class="brand-sub">中国茶文化知识库</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span aria-hidden="true"><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+        <ul>
+          <li><a href="index.html">首页</a></li>
+          <li><a href="tea-types.html">茶叶分类</a></li>
+          <li><a href="brewing.html" aria-current="page">冲泡指南</a></li>
+          <li><a href="teaware.html">茶器礼仪</a></li>
+          <li><a href="history.html">茶史传播</a></li>
+          <li><a href="quiz.html">知识自测</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="pageTitle">
+      <div class="page-hero-bg">
+        <img src="assets/images/tea-serving.webp" alt="暖色茶桌前，一位茶人正用茶具依次斟出茶汤" width="1400" height="934" fetchpriority="high">
+      </div>
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+          <a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">冲泡指南</span>
+        </nav>
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>冲泡指南 · 贰</p>
+        <h1 id="pageTitle">把一泡茶，泡得刚刚好</h1>
+        <p>水温高低、投茶多少、浸泡多久，都会写进最后的滋味里。记住几个简单的数字，再按自己的口味微调。</p>
+      </div>
+      <span class="page-index" aria-hidden="true">02</span>
+    </section>
+
+    <section class="section" aria-labelledby="introTitle">
+      <div class="container brewing-intro">
+        <figure class="image-card">
+          <img src="assets/images/tea-golden-cup.webp" alt="金边茶杯中透亮的琥珀色茶汤，杯口映着温暖的光" width="1400" height="2489" loading="lazy">
+          <figcaption>一盏好茶，色、香、味都恰好</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>先记住三件事</p>
+          <h2 id="introTitle">好喝的第一步，<br>是选对水温与时间</h2>
+          <p>泡茶没有唯一的标准答案。茶叶的老嫩、形状、年份，甚至当天的天气和心情，都会影响一杯茶的味道。但对初学者来说，先掌握水温、茶水比和时间，就能避开大部分苦涩。</p>
+          <div class="three-keys">
+            <div class="key-card"><strong>水温</strong><span>决定香气与滋味释放的快慢。嫩茶宜稍凉，粗老茶和紧压茶可用高温。</span></div>
+            <div class="key-card"><strong>茶水比</strong><span>茶太少味淡，茶太多容易浓涩。小杯功夫泡与大杯清饮要区别对待。</span></div>
+            <div class="key-card"><strong>时间</strong><span>前几泡快进快出，之后逐泡延长。不要把茶叶一直闷在热水里。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="brew-assistant" aria-labelledby="assistantTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>互动 · 智能冲泡助手</p>
+          <h2 id="assistantTitle">今天这杯茶，放多少茶叶？</h2>
+          <p>先选茶类，再拖动杯子容量。下面会立即给出建议投茶量、水温、出汤时间、推荐器皿和冲泡步骤。</p>
+        </div>
+
+        <div class="assistant-grid">
+          <form class="brew-form" id="brewForm" novalidate>
+            <fieldset class="tea-picker">
+              <legend><span class="brew-step-title"><span class="step-no" aria-hidden="true">1</span>今天想泡什么茶？</span></legend>
+              <div class="tea-options">
+                <label class="tea-option"><input type="radio" name="teaType" value="green" checked><span>绿茶</span></label>
+                <label class="tea-option"><input type="radio" name="teaType" value="white"><span>白茶</span></label>
+                <label class="tea-option"><input type="radio" name="teaType" value="yellow"><span>黄茶</span></label>
+                <label class="tea-option"><input type="radio" name="teaType" value="oolong"><span>乌龙茶</span></label>
+                <label class="tea-option"><input type="radio" name="teaType" value="black"><span>红茶</span></label>
+                <label class="tea-option"><input type="radio" name="teaType" value="dark"><span>黑茶</span></label>
+              </div>
+            </fieldset>
+
+            <div class="volume-control">
+              <div class="volume-label-row">
+                <label for="cupVolume"><span class="step-no" aria-hidden="true">2</span>杯子容量</label>
+                <output class="volume-output" id="volumeOutput" for="cupVolume">150 ml</output>
+              </div>
+              <input class="volume-slider" id="cupVolume" name="cupVolume" type="range" min="100" max="600" step="10" value="150" aria-describedby="volumeHint">
+              <div class="range-scale" aria-hidden="true"><span>100 ml</span><span>600 ml</span></div>
+              <p class="field-hint" id="volumeHint">拖动滑块，建议投茶量会同步变化。结果保留到 0.5 g，方便称量。</p>
+            </div>
+
+            <button class="brew-reset" type="reset">↺ 恢复推荐值</button>
+          </form>
+
+          <section class="brew-result" id="brewResult" aria-labelledby="brewResultTitle">
+            <div class="result-top">
+              <p class="result-eyebrow" id="brewResultTitle">你的专属冲泡建议</p>
+              <span class="result-tea" id="resultTea">绿茶</span>
+            </div>
+            <div class="result-main">
+              <span class="result-label">建议投茶量</span>
+              <p class="result-amount"><strong id="resultAmount">3.0</strong><span>g</span></p>
+            </div>
+            <div class="result-facts">
+              <div><span>建议水温</span><strong id="resultTemp">80–85℃</strong></div>
+              <div><span>出汤时间</span><strong id="resultTime">20–30 秒</strong></div>
+              <div><span>推荐器皿</span><strong id="resultVessel">玻璃杯 / 盖碗</strong></div>
+            </div>
+            <p class="result-note" id="resultNote">绿茶细嫩，水温不宜过高。可先注入少量热水润茶，再沿杯壁注水，避免把茶叶冲得上下翻滚。</p>
+            <ol class="result-steps" id="resultSteps">
+              <li>温杯后投入干茶，轻嗅茶香。</li>
+              <li>注入 80–85℃ 热水，至杯身七分满。</li>
+              <li>静候 20–30 秒，待茶芽舒展即可品饮。</li>
+            </ol>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="quick-table" aria-labelledby="tableTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>速查表 · 建议收藏</p>
+          <h2 id="tableTitle">六大茶类冲泡速查</h2>
+          <p>以下按 150 ml 水量给出日常功夫泡建议。喜欢淡一点，可减少投茶量或缩短浸泡时间。</p>
+        </div>
+        <div class="table-wrap" role="region" aria-label="六大茶类冲泡数据表，可左右滑动查看" tabindex="0">
+          <table class="brew-table">
+            <caption class="sr-only">六大茶类在 150 毫升水中的建议水温、投茶量、出汤时间和器皿</caption>
+            <thead>
+              <tr><th scope="col">茶类</th><th scope="col">建议水温</th><th scope="col">投茶量（150 ml）</th><th scope="col">出汤时间</th><th scope="col">推荐器皿</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">绿茶</th><td>80–85℃</td><td>3.0 g</td><td>20–30 秒</td><td>玻璃杯 / 盖碗</td></tr>
+              <tr><th scope="row">白茶</th><td>90–95℃</td><td>3.5 g</td><td>30–45 秒</td><td>盖碗 / 玻璃杯</td></tr>
+              <tr><th scope="row">黄茶</th><td>80–85℃</td><td>3.0 g</td><td>25–35 秒</td><td>玻璃杯 / 盖碗</td></tr>
+              <tr><th scope="row">乌龙茶</th><td>95–100℃</td><td>7.5 g</td><td>10–20 秒</td><td>盖碗 / 紫砂壶</td></tr>
+              <tr><th scope="row">红茶</th><td>90–95℃</td><td>3.5 g</td><td>20–30 秒</td><td>盖碗 / 瓷壶</td></tr>
+              <tr><th scope="row">黑茶</th><td>95–100℃</td><td>5.0 g</td><td>10–20 秒</td><td>盖碗 / 紫砂壶</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="scroll-hint">← 左右滑动表格，查看完整内容 →</p>
+        <p class="table-note">小提示：大杯清饮可适当减少投茶量并延长浸泡时间；乌龙茶、黑茶常采用小壶小杯功夫泡法，可多次续泡。以上数值为通用参考，请按茶叶实际状态和个人口味调整。</p>
+      </div>
+    </section>
+
+    <section class="section section-tinted" aria-labelledby="stepsTitle">
+      <div class="container steps-panel">
+        <figure class="image-card">
+          <img src="assets/images/tea-cups.webp" alt="木质茶盘上整齐排列的一排小品茗杯，等待茶汤分入" width="1400" height="2099" loading="lazy">
+          <figcaption>温杯、投茶、注水、出汤、分杯</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>一泡茶的五个动作</p>
+          <h2 id="stepsTitle">慢慢来，把每一步都做清楚</h2>
+          <ol class="steps-list">
+            <li><span class="step-number" aria-hidden="true">01</span><div><h3>温杯洁具</h3><p>先用热水烫热杯、壶再倒掉。既清洁，也避免热茶倒进冷杯后温度骤降。</p></div></li>
+            <li><span class="step-number" aria-hidden="true">02</span><div><h3>投茶闻香</h3><p>按杯容量投茶，干茶可先闻一闻。乌龙茶投茶量较多，细嫩绿茶则宜少不宜多。</p></div></li>
+            <li><span class="step-number" aria-hidden="true">03</span><div><h3>注水控温</h3><p>按茶类选择水温。沿杯壁缓注可减少对嫩叶的冲击，高冲则有助于高香乌龙散发香气。</p></div></li>
+            <li><span class="step-number" aria-hidden="true">04</span><div><h3>及时出汤</h3><p>功夫泡法要把茶汤倒出，避免茶叶长时间浸在热水里。每一泡按滋味逐次延时。</p></div></li>
+            <li><span class="step-number" aria-hidden="true">05</span><div><h3>公道分杯</h3><p>先倒入公道杯，再均匀分到每个小品杯，让每位客人喝到的浓淡一致。</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mistakeTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>避坑指南</p>
+          <h2 id="mistakeTitle">四个常见冲泡误区</h2>
+          <p>有时候不是茶叶不好，只是一个小动作没做对。看看下面这些习惯，你中了几个？</p>
+        </div>
+        <div class="mistake-grid">
+          <article class="mistake-card"><h3>所有茶都用 100℃ 沸水</h3><p>细嫩的绿茶、黄茶容易被高温烫熟，茶汤易苦涩。建议先把水温降到 80–85℃ 再冲泡。</p></article>
+          <article class="mistake-card"><h3>茶叶一直泡在杯子里</h3><p>长时间浸泡会让涩味物质析出过多。功夫泡法要及时出汤；玻璃杯泡绿茶可续水，但别闷太久。</p></article>
+          <article class="mistake-card"><h3>不管什么茶都要“洗茶”</h3><p>名优绿茶、白毫银针等嫩茶通常不必洗；紧压黑茶、颗粒形乌龙可按需快速润茶一次，时间要短。</p></article>
+          <article class="mistake-card"><h3>只凭汤色判断茶的好坏</h3><p>汤色会受工艺、浓度、年份和光线影响。还要闻香气、尝滋味、摸叶底，并确认没有霉味、烟焦味等杂味。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" aria-label="继续探索">
+      <div class="container">
+        <div class="next-links">
+          <a class="next-link" href="tea-types.html">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M19 12H5m5.5-5.5L5 12l5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span><small>上一篇 · 先认识茶</small><strong>茶叶分类</strong></span>
+          </a>
+          <a class="next-link next-right" href="teaware.html">
+            <span><small>下一篇 · 茶桌美学</small><strong>茶器与礼仪</strong></span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-5.5-5.5L19 12l-5.5 5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a class="brand" href="index.html" aria-label="一盏茶 · 返回首页">
+            <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" focusable="false">
+              <path d="M4.6 12.8c3.3-.3 6.1-1.7 8.1-4.8.8-1.2 1.4-2.6 1.8-4.3 2.9 2.4 4.2 5.5 3.8 8.8-.5 3.7-3.5 6.4-7.6 6.4-3.8 0-6.5-2-8.3-6.1 1.3.1 2.1.1 2.2 0Z" fill="currentColor"/>
+              <path d="M3.7 20c3.4-.9 6.5-2.4 9.2-4.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            </svg>
+          </span>
+            <span><span class="brand-text">一盏茶</span><span class="brand-sub">中国茶文化知识库</span></span>
+          </a>
+          <p>从一片茶叶出发，认识中国茶的科学、技艺与生活美学。边看、边泡、边学，让知识像茶香一样慢慢散开。</p>
+        </div>
+        <div>
+          <h2 class="footer-title">知识栏目</h2>
+          <ul class="footer-links">
+            <li><a href="tea-types.html">茶叶分类</a></li>
+            <li><a href="brewing.html">冲泡指南</a></li>
+            <li><a href="teaware.html">茶器礼仪</a></li>
+            <li><a href="history.html">茶史传播</a></li>
+            <li><a href="quiz.html">知识自测</a></li>
+            <li><a href="index.html#siteSearchForm">知识速查</a></li>
+          </ul>
+        </div>
+        <div class="footer-tip">
+          <h2 class="footer-title">今日茶语</h2>
+          <p><strong>茶者，南方之嘉木也。</strong>—— 陆羽《茶经》</p>
+          <p>内容参考《茶经》、GB/T 30766-2014《茶叶分类》等公开资料，仅供科普分享。冲泡时间与用量为日常参考，可按个人口味调整。</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 一盏茶 · 中国茶文化知识库</span>
+        <span>图片素材来自 Pexels · <a href="assets/images/CREDITS.md">图片来源说明</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="返回页面顶部">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+      <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+  <script src="js/main.js" defer></script>
+  <script src="js/brewing.js" defer></script>
+</body>
+</html>
